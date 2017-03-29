@@ -34,7 +34,9 @@ Me as the only developer.
 - [Software Requirements Specification]
 
 ### Iteration Pages
-- [Iteration 0 - ZFR]
-- [Iteration 1 - MVP]
+- Iteration 0 - ZFR
+- Iteration 1 - MVP
+- Iteration 2 - creating network with router.
+- Iteration 3 - fix user interface of the indices.
 
 
